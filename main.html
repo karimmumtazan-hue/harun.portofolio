@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Keren</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      
+      /* Tambahkan ini agar scroll smooth */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: #0f172a;
+        color: white;
+        overflow-x: hidden;
+      }
+
+      header {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        position: relative;
+      }
+
+      .glow {
+        color: #38bdf8;
+        text-shadow:
+          0 0 10px #38bdf8,
+          0 0 20px #38bdf8,
+          0 0 40px #38bdf8;
+      }
+
+      .typing {
+        font-size: 2.5rem;
+        font-weight: bold;
+      }
+
+      .desc {
+        margin-top: 15px;
+        color: #cbd5e1;
+        max-width: 600px;
+        line-height: 1.6;
+      }
+
+      .btn {
+        margin-top: 25px;
+        padding: 12px 25px;
+        border: none;
+        background: #38bdf8;
+        color: black;
+        font-weight: bold;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #38bdf8;
+      }
+
+      section {
+        padding: 80px 10%;
+      }
+
+      .title {
+        font-size: 2rem;
+        margin-bottom: 40px;
+        color: #38bdf8;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        background: #1e293b;
+        padding: 25px;
+        border-radius: 20px;
+        transition: 0.3s;
+        border: 1px solid transparent;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+        border: 1px solid #38bdf8;
+        box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+        color: #38bdf8;
+      }
+
+      /* Perbaikan styling link di dalam card */
+      .card a {
+        display: inline-block;
+        margin-top: 10px;
+        color: #38bdf8;
+        text-decoration: none;
+        font-weight: bold;
+        border-bottom: 1px dashed #38bdf8;
+        transition: 0.3s;
+      }
+
+      .card a:hover {
+        color: #ffffff;
+        border-bottom: 1px solid #ffffff;
+      }
+
+      .project-img {
+        width: 50%;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 15px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 30px;
+        background: #020617;
+        color: #94a3b8;
+      }
+
+      .scrollTop {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        width: 50px;
+        height: 50px;
+        border: none;
+        border-radius: 50%;
+        background: #38bdf8;
+        color: black;
+        font-size: 20px;
+        cursor: pointer;
+        display: none;
+        font-weight: bold;
+        z-index: 100; /* Agar selalu di atas */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <header>
+      <h1 class="typing">
+        Halo, Saya <span class="glow" id="typingText"></span>
+      </h1>
+
+      <p class="desc">
+        Frontend Developer • UI Designer • Content Creator • Anak Nongkrong Tapi
+        Produktif 😎
+      </p>
+
+      <button class="btn" onclick="scrollToAbout()">Lihat Portfolio</button>
+    </header>
+
+
+    <!-- PROJECT -->
+    <!-- DITAMBAHKAN ID="about" AGAR TOMBOL BISA SCROLL KE SINI -->
+    <section id="about">
+      <h2 class="title">Project Saya</h2>
+
+      <div class="cards">
+        <!-- CARD 1 -->
+        <div class="card">
+          <img
+            src="images/photo_2026-06-14_08-45-36.jpg"
+            alt="Kitab Aqidatuna"
+            class="project-img"
+          />
+
+          <h3>KITAB AQIDATUNA</h3>
+
+          <p>Sistem peminjaman buku menggunakan Django dan PostgreSQL.</p>
+          <a href="aqidatuna.html">Lihat Detail →</a>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+          <img
+            src="images/photo_2026-06-14_08-47-44.jpg"
+            alt="Kitab Fathul Ali"
+            class="project-img"
+          />
+
+          <h3>KITAB FATHUL'ALI</h3>
+
+          <p>Dashboard siswa, absensi, dan manajemen data sekolah.</p>
+          <a href="fathul'ali.html">Lihat Detail →</a>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+          <img
+            src="images/photo_2026-06-14_08-49-40.jpg"
+            alt="Kitab Nabiyuna"
+            class="project-img"
+          />
+
+          <h3>KITAB NABIYUNA</h3>
+
+          <p>Landing page modern dengan animasi dan responsive design.</p>
+          <a href="nabiyuna.html">Lihat Detail →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+      <h2 class="title">Kontak</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>📷 Instagram</h3>
+          <p>har.un4104</p>
+          <a href="https://www.instagram.com/har.un4104/" target="_blank">Kunjungi Profil</a>
+        </div>
+
+        <div class="card">
+          <h3>💬 WhatsApp</h3>
+          <p>089688017210</p>
+        </div>
+
+        <div class="card">
+          <h3>📧 Email</h3>
+          <p>h57489738@gmail.com</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Portfolio Anak IT Gaul 🚀</footer>
+
+    <!-- BUTTON -->
+    <button class="scrollTop" id="topBtn">↑</button>
+
+    <script>
+      // Typing Effect
+      const text = "Ha Run";
+      let index = 0;
+
+      function typingEffect() {
+        if (index < text.length) {
+          document.getElementById("typingText").innerHTML += text.charAt(index);
+          index++;
+          setTimeout(typingEffect, 150);
+        }
+      }
+
+      typingEffect();
+
+      // Scroll ke about (sekarang akan work karena ada id="about")
+      function scrollToAbout() {
+        const aboutSection = document.getElementById("about");
+        if (aboutSection) {
+          aboutSection.scrollIntoView({ behavior: "smooth" });
+        } else {
+          console.error("Elemen dengan ID 'about' tidak ditemukan!");
+        }
+      }
+
+      // Tombol scroll atas
+      const topBtn = document.getElementById("topBtn");
+
+      window.onscroll = function () {
+        if (document.documentElement.scrollTop > 300) {
+          topBtn.style.display = "block";
+        } else {
+          topBtn.style.display = "none";
+        }
+      };
+
+      topBtn.onclick = function () {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth",
+        });
+      };
+    </script>
+  </body>
+</html>
